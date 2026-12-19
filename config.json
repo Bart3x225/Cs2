@@ -1,0 +1,237 @@
+{
+  "settings": {
+    "knife_ct_def": 507,
+    "knife_t_def": 507,
+    "agent_ct_def": 5601,
+    "agent_t_def": 5206
+  },
+  "skins": {
+    "both": {
+      "m4a1": {
+        "paint_kit": 1017,
+        "seed": 1,
+        "wear": 1e-06,
+        "legacy_model": true
+      },
+      "sg556": {
+        "paint_kit": 98,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "famas": {
+        "paint_kit": 869,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "galilar": {
+        "paint_kit": 76,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "scar20": {
+        "paint_kit": 1470,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "g3sg1": {
+        "paint_kit": 545,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "usp": {
+        "paint_kit": 1065,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "glock": {
+        "paint_kit": 38,
+        "seed": 34,
+        "wear": 1e-06
+      },
+      "p2000": {
+        "paint_kit": 1181,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "five_seven": {
+        "paint_kit": 831,
+        "seed": 904,
+        "wear": 1e-06
+      },
+      "dual_berettas": {
+        "paint_kit": 710,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "tec9": {
+        "paint_kit": 733,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "cz75a": {
+        "paint_kit": 325,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "revolver": {
+        "paint_kit": 523,
+        "seed": 8,
+        "wear": 1e-06
+      },
+      "mp9": {
+        "paint_kit": 331,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "mp5sd": {
+        "paint_kit": 872,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "p90": {
+        "paint_kit": 726,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "mac10": {
+        "paint_kit": 682,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "bizon": {
+        "paint_kit": 376,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "ump45": {
+        "paint_kit": 93,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "xm1014": {
+        "paint_kit": 169,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "mag7": {
+        "paint_kit": 171,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "nova": {
+        "paint_kit": 101,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "m249": {
+        "paint_kit": 75,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "ak47": {
+        "paint_kit": 1171,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "m4a4": {
+        "paint_kit": 1353,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "aug": {
+        "paint_kit": 1033,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "sawedoff": {
+        "paint_kit": 83,
+        "seed": 1,
+        "wear": 1e-06
+      }
+    },
+    "ct": {
+      "ssg08": {
+        "paint_kit": 253,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "negev": {
+        "paint_kit": 285,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "deagle": {
+        "paint_kit": 185,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "awp": {
+        "paint_kit": 1206,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "p250": {
+        "paint_kit": 162,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "mp7": {
+        "paint_kit": 1436,
+        "seed": 8,
+        "wear": 1e-06
+      },
+      "zeus": {
+        "paint_kit": 292,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "knife": {
+        "paint_kit": 417,
+        "seed": 609,
+        "wear": 1e-06
+      }
+    },
+    "t": {
+      "ssg08": {
+        "paint_kit": 762,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "negev": {
+        "paint_kit": 201,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "deagle": {
+        "paint_kit": 37,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "awp": {
+        "paint_kit": 1026,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "p250": {
+        "paint_kit": 162,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "mp7": {
+        "paint_kit": 1436,
+        "seed": 8,
+        "wear": 1e-06
+      },
+      "zeus": {
+        "paint_kit": 1183,
+        "seed": 1,
+        "wear": 1e-06
+      },
+      "knife": {
+        "paint_kit": 246,
+        "seed": 1,
+        "wear": 1e-06
+      }
+    }
+  }
+}
